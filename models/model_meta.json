@@ -1,0 +1,99 @@
+{
+  "categories": [
+    "Accessories & Hardware",
+    "Batteries & Electrical",
+    "Body & Trim",
+    "Brakes",
+    "Cooling System",
+    "Engine Parts",
+    "Exhaust",
+    "Filters",
+    "Fuel System",
+    "HVAC & Climate",
+    "Lighting",
+    "Suspension & Steering",
+    "Transmission & Drivetrain"
+  ],
+  "n_features": 5000,
+  "accuracy": 0.916,
+  "per_category": {
+    "Accessories & Hardware": {
+      "precision": 0.9359,
+      "recall": 0.9241,
+      "f1": 0.9299,
+      "support": 158.0
+    },
+    "Batteries & Electrical": {
+      "precision": 0.9321,
+      "recall": 0.9321,
+      "f1": 0.9321,
+      "support": 162.0
+    },
+    "Body & Trim": {
+      "precision": 0.9068,
+      "recall": 0.9299,
+      "f1": 0.9182,
+      "support": 157.0
+    },
+    "Brakes": {
+      "precision": 0.9172,
+      "recall": 0.9351,
+      "f1": 0.926,
+      "support": 154.0
+    },
+    "Cooling System": {
+      "precision": 0.9051,
+      "recall": 0.9167,
+      "f1": 0.9108,
+      "support": 156.0
+    },
+    "Engine Parts": {
+      "precision": 0.7966,
+      "recall": 0.8812,
+      "f1": 0.8368,
+      "support": 160.0
+    },
+    "Exhaust": {
+      "precision": 0.9463,
+      "recall": 0.9038,
+      "f1": 0.9246,
+      "support": 156.0
+    },
+    "Filters": {
+      "precision": 0.858,
+      "recall": 0.9205,
+      "f1": 0.8882,
+      "support": 151.0
+    },
+    "Fuel System": {
+      "precision": 0.8654,
+      "recall": 0.931,
+      "f1": 0.897,
+      "support": 145.0
+    },
+    "HVAC & Climate": {
+      "precision": 0.9643,
+      "recall": 0.9,
+      "f1": 0.931,
+      "support": 150.0
+    },
+    "Lighting": {
+      "precision": 0.953,
+      "recall": 0.9045,
+      "f1": 0.9281,
+      "support": 157.0
+    },
+    "Suspension & Steering": {
+      "precision": 1.0,
+      "recall": 0.906,
+      "f1": 0.9507,
+      "support": 149.0
+    },
+    "Transmission & Drivetrain": {
+      "precision": 0.971,
+      "recall": 0.9241,
+      "f1": 0.947,
+      "support": 145.0
+    }
+  }
+}
